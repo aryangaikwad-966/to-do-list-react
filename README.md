@@ -81,3 +81,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ## How to run
 
 Run `npm start` to start the app, and `npm test` to run its tests.
+
+## Status
+
+Currently building — the to-do list app is in progress.
