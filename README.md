@@ -2,6 +2,11 @@
 
 A simple React to-do list app — add, complete, edit and delete tasks.
 
+## Features
+
+- Add, complete, edit and delete tasks
+- Filter by All, Active and Completed
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
