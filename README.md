@@ -85,3 +85,7 @@ Run `npm start` to start the app, and `npm test` to run its tests.
 ## Status
 
 Currently building — the to-do list app is in progress.
+
+## Contributing
+
+Small, focused commits are welcome — one change at a time.
