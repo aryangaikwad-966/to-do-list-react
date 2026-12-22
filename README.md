@@ -89,3 +89,7 @@ Currently building — the to-do list app is in progress.
 ## Contributing
 
 Small, focused commits are welcome — one change at a time.
+
+## License
+
+MIT — see the project for details.
